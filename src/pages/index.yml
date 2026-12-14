@@ -2,51 +2,47 @@ tracklist:
   - title: LIKE THAT (preview)
     artist: "WEST OF EDEN, keanu., slone, jun.e"
     src: /music/likethat_snippet.mp3
-  - title: my heart (preview)
+  - title: BLINDLY (preview)
     artist: "WEST OF EDEN, riensu, jun.e, keanu., yoku, slone"
-    src: /music/myheart_snippet.mp3
-  - title: LATER ft. pryme (preview)
+    src: /music/BLINDLY_snippet.mp3
+  - title: LATER ft. pryme! (preview)
     artist: "WEST OF EDEN, keanu., slone, pryme"
     src: /music/LATER.mp3
-  - title: AWOL ft. hevl (preview)
+  - title: DIRECTIONS (preview)
     artist: "WEST OF EDEN, keanu., jun.e, hevl"
-    src: /music/AWOL.mp3
-  - title: WANT IT (preview)
+    src: /music/DIRECTIONS_snippet.mp3
+  - title: S.O.S. (preview)
     artist: "WEST OF EDEN, riensu, keanu., slone, jun.e"
-    src: /music/WANT_IT.mp3
-  # - title: lights (preview)
-  #   artist: "WEST OF EDEN, riensu, keanu., slone"
-  #   src: /music/lights_snippet.mp3
-  # - title: side (preview)
-  #   artist: "WEST OF EDEN, yoku, riensu, slone, keanu."
-  #   src: /music/side_snippet.mp3
+    src: /music/S.O.S._snippet.mp3
+
 streamingLinks:
   Spotify: "https://open.spotify.com/artist/5UAITt0KoASPqmtWm1Tphl"
-  Soundcloud: "https://soundcloud.com/wstofedn"
+  # Soundcloud: "https://soundcloud.com/wstofedn"
   Apple Music: "https://music.apple.com/us/artist/west-of-eden/1728708854"
 socialLinks:
-  Tiktok: "https://www.tiktok.com/@wstofedn"
+  TikTok: "https://www.tiktok.com/@wstofedn"
   Instagram: "https://www.instagram.com/wstofedn/"
-  Youtube: "https://www.youtube.com/@WESTOFEDEN-collective"
+  YouTube: "https://www.youtube.com/@WESTOFEDEN-collective"
   Twitter: "https://twitter.com/wstofedn"
 demographics:
   countries:
     - US
+    - Japan
     - Philippines
-    - Thailand
-    - Indonesia
+    - Canada
   genderSplit:
-    male: 41%
-    female: 50%
+    male: 42%
+    female: 49%
     nonbinary/ unspecified: 9%
   ageRange:
-    <18: 5%
-    18-24: 40%
-    25-34: 42%
+    <18: 4%
+    18-24: 38%
+    25-34: 44%
     35-44: 8%
-    45+: 4%
+    45+: 6%
 
 mv:
+  - OA-Ib9hU8j4
 
 gallery:
   /src/images/image1.jpg: no description written yet
@@ -60,69 +56,67 @@ gallery:
   /src/images/image9.jpg: no description written yet
 
 shows:
-  - title: "Jimmy Brown w/ ROVV - Like The First Time: North American Tour 2023"
-    artist: riensu
-    date: November 15, 2023
-    highlights:
-      - The Crocodile in Seattle, Washington, United States
-      - Opening Act
-      - "Attendance: 750 ($36-171)"
-  - title: "SHAUN - On the Road: North America Tour 2023"
-    artist: WEST OF EDEN
-    date: April 18, 2023
-    highlights:
-      - Madame Lou’s in Seattle, Washington, United States
-      - Opening Act
-      - "Attendance: 300 ($25-100)"
   - title: "ISAUW Keraton (Headlined by Rocco and Emily Sie)"
-    artist: WEST OF EDEN
+    artist: Opener
     date: May 2024
     highlights:
       - University of Washington - HUB Lawn in Seattle, Washington, United States
-      - Opening Act
       - "Attendance: 200 (Free)"
   - title: "LCN! x WEST OF EDEN x Rodney Tristan Show"
-    artist: WEST OF EDEN
+    artist: Co-headliner
     date: January 9th, 2025
     highlights:
       - Barboza (Capitol Hill) in Seattle, Washington, United States
-      - Co-headlining Act
-      - "Attendance: 200 ($12 SOLD OUT)"
-  - title: "VORTXZ - Call Me On The Phone U.S. Tour 2025"
-    artist: WEST OF EDEN
-    date: April 13th, 2025
-    highlights:
-      - Madame Lou’s in Seattle, Washington, United States
-      - Opening Act
-      - "Attendance: 200 ($20-50)"
+      - "Attendance: 250 ($12 SOLD OUT)"
+
   - title: "ISAUW Keraton (Headlined by Keenan Te, sunkis, & Yung Kai)"
-    artist: WEST OF EDEN
+    artist: Opener
     date: May 3rd, 2025
     highlights:
       - University of Washington - HUB Lawn in Seattle, Washington, United States
-      - Opening Act
       - "Attendance: 500 (Free)"
   - title: "TSAUW Night Market"
-    artist: WEST OF EDEN
+    artist: Opener
     date: May 3rd, 2025
     highlights:
       - University of Washington - Red Square in Seattle, Washington, United States
-      - Headlining Act
       - "Attendance: 500 (Free)"
   - title: "Capitol Hill Block Party"
-    artist: WEST OF EDEN
+    artist: Festival Act
     date: July 19th, 2025
     highlights:
       - Capitol Hill Block Party - Seattle, Washington, United States
-      - Festival Act
       - "Attendance: 200 ($70-250)"
   - title: "demxntia North American Tour"
-    artist: WEST OF EDEN
+    artist: Opener
     date: September 23th, 2025
     highlights:
       - Madame Lou's - Seattle, Washington, United States
-      - Opening Act
       - "Attendance: 200 ($33-89)"
+  - title: "The Playground Show"
+    artist: Headliner
+    date: June 4 - 6, 2026
+    highlights:
+      - "Seattle, WA – Barboza – June 4th – Attendance: 250 – $15 "
+      - "Los Angeles, CA – The Moroccan Lounge – June 6th – Attendance: 250 – $15 "
+  - title: "Global Kick Off Block Party "
+    artist: Festival Act
+    date: June 20th, 2026
+    highlights:
+      - "Shoreline, WA – Cromwell Park"
+      - "Attendance: 250 (Free)"
+  - title: "Bite of Seattle"
+    artist: Festival Act
+    date: July 26th, 2026
+    highlights:
+      - "Seattle, WA – Seattle Center"
+      - "Attendance: 500 (Free)"
+  - title: "Peach Tree Rascals – The SHINE 4 YA Tour "
+    artist: Opener
+    date: November 13th, 2026
+    highlights:
+      - "Seattle, WA – Substation"
+      - "Attendance: 225 ($40)"
 achievements:
   june:
     listeners: 105K
